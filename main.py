@@ -1,7 +1,7 @@
 import random
 game1_count=game2_count=draw=0
 game1=game2=["rock","paper","scissors"]
-num=10
+num=int(input("enter the number of moves"))
 for i in range (1,num,1):
     x=random.choice(game1)
     y=random.choice(game2)
